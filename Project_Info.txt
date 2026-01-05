@@ -1,0 +1,149 @@
+CUSTOM LLM CHATBOT PROJECT
+==========================
+
+This project is a custom chatbot built by fine-tuning a pretrained open-source
+language model (DistilGPT-2) using Hugging Face Transformers and deploying it
+with Gradio. The chatbot runs locally on a user’s machine.
+
+--------------------------------------------------
+MODEL INFORMATION
+--------------------------------------------------
+Model Used: DistilGPT-2
+Type: Pretrained Language Model (GPT-based)
+Fine-tuned on: Custom text data (data.txt)
+Framework: PyTorch + Hugging Face Transformers
+
+--------------------------------------------------
+FEATURES
+--------------------------------------------------
+- Fine-tuned open-source LLM
+- No API keys required
+- Runs completely offline
+- Simple web-based UI using Gradio
+- Beginner friendly project
+
+--------------------------------------------------
+HARDWARE REQUIREMENTS
+--------------------------------------------------
+Minimum:
+- CPU: Any modern Intel / AMD processor
+- RAM: 8 GB
+- Storage: 2 GB free space
+- GPU: Not required
+
+Recommended:
+- RAM: 16 GB
+- SSD storage
+- Optional GPU for faster training
+
+--------------------------------------------------
+SOFTWARE REQUIREMENTS
+--------------------------------------------------
+- Operating System: Windows / Linux / macOS
+- Python: Version 3.9 or higher
+- Anaconda: Recommended
+- VS Code: Optional
+
+--------------------------------------------------
+PYTHON LIBRARIES REQUIRED
+--------------------------------------------------
+torch
+transformers
+gradio
+datasets
+accelerate
+
+--------------------------------------------------
+PROJECT STRUCTURE
+--------------------------------------------------
+chatbot/
+|
+|-- chatbot.py        -> Chatbot application
+|-- trainllm.py       -> Model training script
+|-- data.txt          -> Training data
+|-- PROJECT_INFO.txt  -> Project documentation
+|
+|-- my_llm/           -> Saved trained model (generated after training)
+    |-- model.safetensors
+    |-- config.json
+    |-- tokenizer files
+
+--------------------------------------------------
+STEP-BY-STEP SETUP & RUN INSTRUCTIONS
+--------------------------------------------------
+
+STEP 1: Create Conda Environment
+--------------------------------
+Open Anaconda Prompt and run:
+
+conda create -n myllm python=3.10 -y
+conda activate myllm
+
+--------------------------------
+STEP 2: Go to Project Folder
+--------------------------------
+Example:
+D:
+cd Projects\chatbot
+
+--------------------------------
+STEP 3: Install Required Libraries
+--------------------------------
+pip install torch transformers gradio datasets accelerate
+
+--------------------------------
+STEP 4: Add Training Data
+--------------------------------
+Edit data.txt and add question–answer pairs.
+
+Example:
+Human: What is Python?
+AI: Python is a high-level programming language used for data science.
+
+--------------------------------
+STEP 5: Train the Model
+--------------------------------
+python trainllm.py
+
+After successful training, you will see:
+"Training completed and model saved!"
+
+--------------------------------
+STEP 6: Run the Chatbot
+--------------------------------
+python chatbot.py
+
+Open the link shown in the terminal:
+http://127.0.0.1:7860
+
+--------------------------------
+EXAMPLE QUESTIONS TO ASK
+--------------------------------
+- What is Python?
+- What is machine learning?
+- Who are you?
+- What is data science?
+
+--------------------------------------------------
+IMPORTANT NOTES
+--------------------------------------------------
+- Training on CPU is slow (normal behavior).
+- More data improves chatbot responses.
+- Do NOT upload the my_llm folder to GitHub (large files).
+- You can retrain the model anytime by editing data.txt.
+
+--------------------------------------------------
+PROJECT SUMMARY (INTERVIEW READY)
+--------------------------------------------------
+This project demonstrates fine-tuning a pretrained open-source language model
+and deploying it as a local chatbot using Gradio.
+
+--------------------------------------------------
+AUTHOR
+--------------------------------------------------
+Vedant Jadhav
+
+--------------------------------------------------
+LICENSE
+--------------------------------------------------
+This project is intended for educational and learning purposes only.

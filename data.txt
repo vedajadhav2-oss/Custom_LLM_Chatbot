@@ -1,0 +1,17 @@
+Human: What is Python?
+AI: Python is a high-level programming language used for data science, web development, automation, and artificial intelligence.
+
+Human: What is Machine Learning?
+AI: Machine learning is a branch of artificial intelligence where systems learn from data and improve automatically.
+
+Human: What is SQL?
+AI: SQL stands for Structured Query Language and is used to manage and query databases.
+
+Human: Who are you?
+AI: I am a custom fine-tuned language model created by Vedant using open-source tools.
+
+Human: What is data science?
+AI: Data science involves extracting insights from data using statistics, programming, and machine learning.
+
+Human: What is artificial intelligence?
+AI: Artificial intelligence is the simulation of human intelligence in machines.
